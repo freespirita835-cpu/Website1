@@ -1,6 +1,6 @@
 # BrightSpace — Static Website
 
-A simple, responsive frontend website built with:
+A simple, responsive frontend website  built with:
 - HTML5
 - CSS3
 - Vanilla JavaScript
@@ -21,3 +21,4 @@ simple-static-website/
 ```
 
 No backend, database, package installation, or build step is required.
+making usable website for real word problem solving 
